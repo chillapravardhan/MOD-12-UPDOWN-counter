@@ -1,4 +1,4 @@
-// interfac
+// interface
 interface mod_12_counter_if
 #(
 parameter MOD = 12
